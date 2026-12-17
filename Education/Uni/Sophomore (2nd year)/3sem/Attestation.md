@@ -8,12 +8,12 @@ kanban-plugin: board
 
 - [ ] Math 3.3 | exam |
 - [ ] Physics 2.8 | exam |
-- [ ] OS | exam |
-- [ ] Java | credit |
-- [ ] Mobile | credit |
-- [ ] Interfaces | credit |
+- [ ] OS | exam | 97 (A) ✅
+- [ ] Java | credit | 100 ✅
+- [ ] Mobile | credit | ? ✅
+- [ ] Interfaces | credit | ? ✅
 - [ ] Project Work | credit |
-- [ ] Phys. Educ | credit |
+- [ ] Phys. Educ | credit | 71 ✅
 - [ ] Phys. Educ L | credit |
 
 

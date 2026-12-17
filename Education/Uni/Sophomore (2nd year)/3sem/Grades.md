@@ -11,6 +11,7 @@ kanban-plugin: list
 - [ ] ➕ 2026-11-03 | CW №2 | 9/12
 - [ ] ➕ 2026-11-03 | RT №1 | 2.96
 - [ ] ➕ 2026-11-27 | lab №1 | 2/2
+- [ ] ➕ 2026-12-10 | IHW №1 | 2/2
 
 
 ## Physics 2.8
@@ -24,6 +25,7 @@ kanban-plugin: list
 - [ ] ➕ 2026-11-10 | lab №2 | 3/3
 - [ ] ➕ 2026-11-12 | model №3 | 4/4
 - [ ] ➕ 2026-11-26 | model №4 | 4/4
+- [ ] ➕ 2026-12-10 | colloquium №2 | 7/7
 
 
 ## OS
@@ -37,6 +39,8 @@ kanban-plugin: list
 - [ ] ➕ 2026-11-09 | lab №5 | 9/9
 - [ ] ➕ 2026-11-17 | CW №3 | 10/10
 - [ ] ➕ 2026-11-17 | lab №6 | 8/8
+- [ ] ➕ 2026-12-01 | CW №4 | 10/10
+- [ ] ➕ 2026-12-01 | lab №7 | 9/9
 
 
 ## Java
@@ -84,12 +88,16 @@ kanban-plugin: list
 - [ ] ➕ 2026-11-08 | Test №5 | 7/7
 - [ ] ➕ 2026-11-08 | Test №3 | 2/2
 - [ ] ➕ 2026-11-22 | Test №6 | 7/7
+- [ ] ➕ 2026-11-30 | Test №8 | 7/7
+- [ ] ➕ 2026-12-02 | seminar №4 | 14/15
+- [ ] ➕ 2026-12-10 | CW | 20/20
+- [ ] ➕ 2026-12-14 | work in class | 8/8
 
 
 
 
 %% kanban:settings
 ```
-{"kanban-plugin":"list","list-collapse":[false,false,false,false,false,false,false,false,false],"full-list-lane-width":true,"show-checkboxes":false,"inline-metadata-position":"body"}
+{"kanban-plugin":"list","list-collapse":[false,false,true,true,true,false,false,false,false],"full-list-lane-width":true,"show-checkboxes":false,"inline-metadata-position":"body"}
 ```
 %%
