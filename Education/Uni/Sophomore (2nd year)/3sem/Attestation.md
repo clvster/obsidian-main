@@ -10,11 +10,11 @@ kanban-plugin: board
 - [ ] Physics 2.8 | exam |
 - [ ] OS | exam | 97 (A) ✅
 - [ ] Java | credit | 100 ✅
-- [ ] Mobile | credit | ? ✅
+- [ ] Mobile | credit | 98 ✅
 - [ ] Interfaces | credit | ? ✅
 - [ ] Project Work | credit |
 - [ ] Phys. Educ | credit | 71 ✅
-- [ ] Phys. Educ L | credit |
+- [ ] Phys. Educ L | credit | 96 ✅
 
 
 

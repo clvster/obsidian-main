@@ -13,16 +13,24 @@
             "state": {
               "type": "kanban",
               "state": {
-                "file": "Education/Uni/Sophomore (2nd year)/3sem/Attestation.md",
+                "file": "Education/Uni/Sophomore (2nd year)/3sem/hw.md",
                 "kanbanViewState": {
-                  "kanban-plugin": "board",
+                  "kanban-plugin": "list",
                   "list-collapse": [
+                    false,
+                    false,
+                    false,
+                    false,
+                    false,
+                    false,
+                    false,
+                    false,
                     false
                   ]
                 }
               },
               "icon": "lucide-trello",
-              "title": "Attestation"
+              "title": "hw"
             }
           }
         ]
@@ -203,8 +211,8 @@
   "lastOpenFiles": [
     "Education/Uni/Sophomore (2nd year)/3sem/Grades.md",
     "Education/Uni/Sophomore (2nd year)/3sem/hw.md",
-    "Education/Meetup. SRE. T-Bank.md",
     "Education/Uni/Sophomore (2nd year)/3sem/Attestation.md",
+    "Education/Meetup. SRE. T-Bank.md",
     "Education/Uni/Freshman (1st year)/2sem/hw.md",
     "Education/Uni/Sophomore (2nd year)/3sem/Subjects/Physics 2.8/Lecture 1..md",
     "Education/Uni/Freshman (1st year)/2sem/Attestation.md",
