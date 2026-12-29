@@ -11,26 +11,17 @@
             "id": "251a231663657097",
             "type": "leaf",
             "state": {
-              "type": "kanban",
+              "type": "markdown",
               "state": {
-                "file": "Education/Uni/Sophomore (2nd year)/3sem/hw.md",
-                "kanbanViewState": {
-                  "kanban-plugin": "list",
-                  "list-collapse": [
-                    false,
-                    false,
-                    false,
-                    false,
-                    false,
-                    false,
-                    false,
-                    false,
-                    false
-                  ]
-                }
+                "file": "Education/Uni/Sophomore (2nd year)/3sem/Subjects/Physics 2.8/Lecture 2.  Напряжённость поля протяжённых зарядов. Теорема Гаусса.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
-              "icon": "lucide-trello",
-              "title": "hw"
+              "icon": "lucide-file",
+              "title": "Lecture 2.  Напряжённость поля протяжённых зарядов. Теорема Гаусса"
             }
           }
         ]
@@ -209,12 +200,23 @@
   },
   "active": "251a231663657097",
   "lastOpenFiles": [
+    "Education/Uni/Sophomore (2nd year)/3sem/Subjects/Physics 2.8/Lecture 1..md",
+    "Education/Uni/Sophomore (2nd year)/3sem/Subjects/Physics 2.8/Lecture 2.  Напряжённость поля протяжённых зарядов. Теорема Гаусса.md",
+    "_resources/Images/Pasted image 20261229173256.png",
+    "_resources/Images/Pasted image 20261229173253.png",
+    "_resources/Images/Pasted image 20261229173238.png",
+    "_resources/Images/Pasted image 20261229173218.png",
+    "_resources/Images/Pasted image 20261229173153.png",
+    "_resources/Images/Pasted image 20261229173133.png",
+    "_resources/Images/Pasted image 20261229173121.png",
+    "_resources/Images/Pasted image 20261229173114.png",
+    "_resources/Images/Pasted image 20261229173034.png",
+    "_resources/Images/Pasted image 20261229173030.png",
+    "Education/Uni/Sophomore (2nd year)/3sem/Attestation.md",
     "Education/Uni/Sophomore (2nd year)/3sem/Grades.md",
     "Education/Uni/Sophomore (2nd year)/3sem/hw.md",
-    "Education/Uni/Sophomore (2nd year)/3sem/Attestation.md",
     "Education/Meetup. SRE. T-Bank.md",
     "Education/Uni/Freshman (1st year)/2sem/hw.md",
-    "Education/Uni/Sophomore (2nd year)/3sem/Subjects/Physics 2.8/Lecture 1..md",
     "Education/Uni/Freshman (1st year)/2sem/Attestation.md",
     "Education/Uni/Freshman (1st year)/2sem/Grades.md",
     "Education/Uni/Sophomore (2nd year)/3sem/Subjects/Physics 2.8/Lecture 5..md",
@@ -236,11 +238,7 @@
     "Life/gym/toji/Weekly_Summary.md",
     "Life/gym/toji/Toji_Guide.md",
     "Life/gym/toji/Toji_Plan.md",
-    "Life/gym/Toji_Guide.md",
-    "Life/gym/toji/fat_mass_trend.png",
-    "Life/gym/toji/body_weight_trend.png",
     "Life/gym/toji/sources_original",
-    "Life/gym/toji/skeletal_muscle_trend.png",
     "Life/gym/toji/Training_Log.csv",
     "Life/gym/toji/Measurements.csv",
     "Life/gym/toji",
@@ -251,13 +249,6 @@
     "Education/Uni/Freshman (1st year)/2sem/Subjects/History/Перестройка.canvas",
     "Education/Courses/2026/PrepYSDA/ProbTheory",
     "Education/Uni/Sophomore (2nd year)/3sem/Untitled.canvas",
-    "_resources/Images/Pasted image 20260626211111.png",
-    "_resources/Images/Pasted image 20260626190548.png",
-    "_resources/Images/Pasted image 20260527114831.png",
-    "_resources/Images/Pasted image 20260526091446.png",
-    "_resources/Images/Pasted image 20260516112925.png",
-    "_resources/Images/Pasted image 20260516112923.png",
-    "_resources/Images/Pasted image 20260516112214.png",
     "Education/Uni/Freshman (1st year)/1sem/Subjects/IntroInPr/Untitled.canvas",
     "Education/Uni/Freshman (1st year)/1sem/Subjects/Untitled.canvas"
   ]

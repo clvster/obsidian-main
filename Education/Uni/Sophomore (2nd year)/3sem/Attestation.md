@@ -11,9 +11,9 @@ kanban-plugin: board
 - [ ] OS | exam | 97 (A) ✅
 - [ ] Java | credit | 100 ✅
 - [ ] Mobile | credit | 98 ✅
-- [ ] Interfaces | credit | ? ✅
+- [ ] Interfaces | credit | 100 ✅
 - [ ] Project Work | credit |
-- [ ] Phys. Educ | credit | 71 ✅
+- [ ] Phys. Educ | credit | 72 ✅
 - [ ] Phys. Educ L | credit | 96 ✅
 
 
